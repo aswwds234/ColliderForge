@@ -1,0 +1,862 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 529e895ec2d10d54fbd260ce29d7ea5d, type: 3}
+  m_Name: Humanoid Default
+  m_EditorClassIdentifier: ColliderForge.Editor::ColliderForge.CharacterTemplate
+  rig: 0
+  templateId: colliderforge.humanoid.v1
+  bodyPattern: (?i)(body|torso|head|^skin$)
+  referencePattern: (?i)(cloth|garment|shirt|pants|hair|hat|armor|armour|cape|weapon|accessor|shoe)
+  dominantVertexThreshold: 30
+  mergeChainSegments: 1
+  minimumCoverage: 0.9
+  totalMass: 70
+  minimumMass: 0.5
+  mainRegionKey: chest
+  bones:
+  - key: head
+    pattern: (?i)^Head$
+    humanBone: 10
+    alternatives: 
+    optional: 0
+  - key: neck
+    pattern: (?i)^Neck$
+    humanBone: 9
+    alternatives: 
+    optional: 1
+  - key: chest
+    pattern: (?i)^Chest$
+    humanBone: 8
+    alternatives: 36000000
+    optional: 0
+  - key: upperChest
+    pattern: (?i)^UpperChest$
+    humanBone: 54
+    alternatives: 
+    optional: 1
+  - key: abdomen
+    pattern: (?i)^Spine$
+    humanBone: 7
+    alternatives: 
+    optional: 0
+  - key: pelvis
+    pattern: (?i)^Hips$
+    humanBone: 0
+    alternatives: 
+    optional: 0
+  - key: leftUpperArm
+    pattern: (?i)^LeftUpperArm$
+    humanBone: 13
+    alternatives: 
+    optional: 0
+  - key: leftLowerArm
+    pattern: (?i)^LeftLowerArm$
+    humanBone: 15
+    alternatives: 
+    optional: 0
+  - key: leftHand
+    pattern: (?i)^LeftHand$
+    humanBone: 17
+    alternatives: 
+    optional: 1
+  - key: leftUpperLeg
+    pattern: (?i)^LeftUpperLeg$
+    humanBone: 1
+    alternatives: 
+    optional: 0
+  - key: leftLowerLeg
+    pattern: (?i)^LeftLowerLeg$
+    humanBone: 3
+    alternatives: 
+    optional: 0
+  - key: leftFoot
+    pattern: (?i)^LeftFoot$
+    humanBone: 5
+    alternatives: 
+    optional: 1
+  - key: rightUpperArm
+    pattern: (?i)^RightUpperArm$
+    humanBone: 14
+    alternatives: 
+    optional: 0
+  - key: rightLowerArm
+    pattern: (?i)^RightLowerArm$
+    humanBone: 16
+    alternatives: 
+    optional: 0
+  - key: rightHand
+    pattern: (?i)^RightHand$
+    humanBone: 18
+    alternatives: 
+    optional: 1
+  - key: rightUpperLeg
+    pattern: (?i)^RightUpperLeg$
+    humanBone: 2
+    alternatives: 
+    optional: 0
+  - key: rightLowerLeg
+    pattern: (?i)^RightLowerLeg$
+    humanBone: 4
+    alternatives: 
+    optional: 0
+  - key: rightFoot
+    pattern: (?i)^RightFoot$
+    humanBone: 6
+    alternatives: 
+    optional: 1
+  regions:
+  - key: head
+    name: head
+    boneKey: head
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones:
+    - neck
+    excludedBones: []
+    hurt:
+      partTag: head
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: chest
+    name: chest
+    boneKey: chest
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones:
+    - upperChest
+    excludedBones: []
+    hurt:
+      partTag: chest
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 1
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: abdomen
+    name: abdomen
+    boneKey: abdomen
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: abdomen
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: pelvis
+    name: pelvis
+    boneKey: pelvis
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.01
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: pelvis
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: leftUpperArm
+    name: leftUpperArm
+    boneKey: leftUpperArm
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: arm
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: leftLowerArm
+    name: leftLowerArm
+    boneKey: leftLowerArm
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: arm
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: leftHand
+    name: leftHand
+    boneKey: leftHand
+    enabled: 0
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: hand
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: leftUpperLeg
+    name: leftUpperLeg
+    boneKey: leftUpperLeg
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: leg
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: leftLowerLeg
+    name: leftLowerLeg
+    boneKey: leftLowerLeg
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: leg
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: leftFoot
+    name: leftFoot
+    boneKey: leftFoot
+    enabled: 0
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: foot
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: rightUpperArm
+    name: rightUpperArm
+    boneKey: rightUpperArm
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: arm
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: rightLowerArm
+    name: rightLowerArm
+    boneKey: rightLowerArm
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: arm
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: rightHand
+    name: rightHand
+    boneKey: rightHand
+    enabled: 0
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: hand
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: rightUpperLeg
+    name: rightUpperLeg
+    boneKey: rightUpperLeg
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: leg
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: rightLowerLeg
+    name: rightLowerLeg
+    boneKey: rightLowerLeg
+    enabled: 1
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: leg
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  - key: rightFoot
+    name: rightFoot
+    boneKey: rightFoot
+    enabled: 0
+    includeChildren: 0
+    weightThreshold: 0.5
+    selectionBones: []
+    excludedBones: []
+    hurt:
+      partTag: foot
+      groupTags: 
+      ownerId: 
+      aimAnchorId: 
+      customData: 
+      isBullseye: 0
+      isSniperTarget: 0
+      isPriorityTarget: 0
+      isIgnoredByFriendlyProjectiles: 0
+      damageModifier: 0
+  sets:
+  - key: hurt
+    name: HurtBox
+    generate: 1
+    coverage: 1
+    quantile: 0.9
+    color: {r: 0, g: 1, b: 1, a: 1}
+    profile:
+      profileId: 201c5a7e23e94b189f17d24c13e055b7
+      purpose: 1
+      adapterId: 
+      mainRegionId: 
+      strategy: 0
+      queryLayer: 
+      layerKey: 0
+      layerKeyConfirmed: 0
+      queryTriggers: 2
+      configureNative: 0
+      layerName: 
+      trigger: 0
+      enabled: 1
+      material: {fileID: 0}
+    shapes:
+    - regionKey: head
+      referenceChildKey: 
+      kind: 2
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: chest
+      referenceChildKey: 
+      kind: 1
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: abdomen
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: pelvis
+      referenceChildKey: 
+      kind: 1
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftUpperArm
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftLowerArm
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftHand
+      referenceChildKey: 
+      kind: 1
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftUpperLeg
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftLowerLeg
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftFoot
+      referenceChildKey: 
+      kind: 1
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightUpperArm
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightLowerArm
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightHand
+      referenceChildKey: 
+      kind: 1
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightUpperLeg
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightLowerLeg
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightFoot
+      referenceChildKey: 
+      kind: 1
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+  - key: ragdoll
+    name: Ragdoll
+    generate: 0
+    coverage: 1
+    quantile: 0.85
+    color: {r: 0, g: 1, b: 1, a: 1}
+    profile:
+      profileId: 3f58385b14c7487da9a4b67c0f1d4bdf
+      purpose: 2
+      adapterId: 
+      mainRegionId: 
+      strategy: 0
+      queryLayer: 
+      layerKey: 0
+      layerKeyConfirmed: 0
+      queryTriggers: 2
+      configureNative: 0
+      layerName: 
+      trigger: 0
+      enabled: 1
+      material: {fileID: 0}
+    shapes:
+    - regionKey: pelvis
+      referenceChildKey: 
+      kind: 1
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: chest
+      referenceChildKey: 
+      kind: 1
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: head
+      referenceChildKey: 
+      kind: 2
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftUpperArm
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftLowerArm
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftUpperLeg
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: leftLowerLeg
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightUpperArm
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightLowerArm
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightUpperLeg
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+    - regionKey: rightLowerLeg
+      referenceChildKey: 
+      kind: 0
+      axis: 0
+      manualAxis: {x: 0, y: 1, z: 0}
+      pointA: {x: 0, y: 0, z: 0}
+      pointB: {x: 0, y: 1, z: 0}
+      overrideCoverage: 0
+      coverage: 1
+      quantile: 0.9
+  ragdoll:
+  - boneKey: pelvis
+    parentKey: 
+    regionKey: pelvis
+    mergedBoneKeys: []
+    shape: 1
+    massFraction: 0.15
+    twistLow: 0
+    twistHigh: 0
+    swing1: 0
+    swing2: 0
+    needsConfirmation: 0
+  - boneKey: chest
+    parentKey: pelvis
+    regionKey: chest
+    mergedBoneKeys:
+    - abdomen
+    - upperChest
+    shape: 1
+    massFraction: 0.3
+    twistLow: -20
+    twistHigh: 20
+    swing1: 10
+    swing2: 10
+    needsConfirmation: 0
+  - boneKey: head
+    parentKey: chest
+    regionKey: head
+    mergedBoneKeys:
+    - neck
+    shape: 2
+    massFraction: 0.08
+    twistLow: -40
+    twistHigh: 25
+    swing1: 25
+    swing2: 25
+    needsConfirmation: 0
+  - boneKey: leftUpperArm
+    parentKey: chest
+    regionKey: leftUpperArm
+    mergedBoneKeys: []
+    shape: 0
+    massFraction: 0.035
+    twistLow: -70
+    twistHigh: 10
+    swing1: 50
+    swing2: 50
+    needsConfirmation: 0
+  - boneKey: leftLowerArm
+    parentKey: leftUpperArm
+    regionKey: leftLowerArm
+    mergedBoneKeys: []
+    shape: 0
+    massFraction: 0.025
+    twistLow: -90
+    twistHigh: 0
+    swing1: 0
+    swing2: 10
+    needsConfirmation: 0
+  - boneKey: leftUpperLeg
+    parentKey: pelvis
+    regionKey: leftUpperLeg
+    mergedBoneKeys: []
+    shape: 0
+    massFraction: 0.1
+    twistLow: -20
+    twistHigh: 70
+    swing1: 30
+    swing2: 30
+    needsConfirmation: 0
+  - boneKey: leftLowerLeg
+    parentKey: leftUpperLeg
+    regionKey: leftLowerLeg
+    mergedBoneKeys: []
+    shape: 0
+    massFraction: 0.075
+    twistLow: -80
+    twistHigh: 0
+    swing1: 0
+    swing2: 10
+    needsConfirmation: 0
+  - boneKey: rightUpperArm
+    parentKey: chest
+    regionKey: rightUpperArm
+    mergedBoneKeys: []
+    shape: 0
+    massFraction: 0.035
+    twistLow: -70
+    twistHigh: 10
+    swing1: 50
+    swing2: 50
+    needsConfirmation: 0
+  - boneKey: rightLowerArm
+    parentKey: rightUpperArm
+    regionKey: rightLowerArm
+    mergedBoneKeys: []
+    shape: 0
+    massFraction: 0.025
+    twistLow: -90
+    twistHigh: 0
+    swing1: 0
+    swing2: 10
+    needsConfirmation: 0
+  - boneKey: rightUpperLeg
+    parentKey: pelvis
+    regionKey: rightUpperLeg
+    mergedBoneKeys: []
+    shape: 0
+    massFraction: 0.1
+    twistLow: -20
+    twistHigh: 70
+    swing1: 30
+    swing2: 30
+    needsConfirmation: 0
+  - boneKey: rightLowerLeg
+    parentKey: rightUpperLeg
+    regionKey: rightLowerLeg
+    mergedBoneKeys: []
+    shape: 0
+    massFraction: 0.075
+    twistLow: -80
+    twistHigh: 0
+    swing1: 0
+    swing2: 10
+    needsConfirmation: 0

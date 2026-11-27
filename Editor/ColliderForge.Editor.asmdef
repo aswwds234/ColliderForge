@@ -1,0 +1,10 @@
+{
+  "name": "ColliderForge.Editor",
+  "rootNamespace": "ColliderForge",
+  "references": [
+    "ColliderForge.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

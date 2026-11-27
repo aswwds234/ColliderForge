@@ -1,0 +1,22 @@
+:root { --cf-accent: rgb(90, 190, 220); }
+ScrollView { flex-grow: 1; padding: 16px; }
+#title { font-size: 23px; -unity-font-style: bold; color: var(--cf-accent); margin-bottom: 4px; }
+#subtitle { margin-bottom: 12px; }
+.section { -unity-font-style: bold; margin-top: 16px; margin-bottom: 8px; font-size: 14px; }
+Button { min-height: 28px; margin-top: 4px; margin-bottom: 4px; }
+.status { white-space: normal; padding: 10px; background-color: rgba(90, 190, 220, 0.12); margin-top: 4px; margin-bottom: 8px; }
+HelpBox { margin-top: 8px; }
+.write-footer { padding-left: 16px; padding-right: 16px; padding-bottom: 8px; flex-shrink: 0; }
+.write-footer .section { margin-top: 6px; }
+.physics-row, .plan-row { flex-direction: row; margin-top: 5px; margin-bottom: 5px; }
+.plan-row { background-color: rgba(90, 190, 220, 0.12); padding: 6px; }
+.plan-cell { flex-grow: 1; flex-basis: 0; min-width: 80px; margin-right: 8px; white-space: normal; }
+.plan-cell Label { white-space: normal; }
+#pose-panel { margin-top: 12px; padding-top: 8px; border-top-width: 1px; border-top-color: rgba(90, 190, 220, 0.4); }
+#pose-panel Label { white-space: normal; }
+#pose-report { padding: 4px; }
+.pose-report-row { margin-bottom: 4px; padding: 4px; background-color: rgba(90, 190, 220, 0.08); }
+.pose-report-row > Toggle { min-height: 30px; }
+.pose-report-row Button { white-space: normal; min-height: 32px; }
+#pose-panel > Toggle { color: var(--cf-accent); -unity-font-style: bold; font-size: 14px; min-height: 30px; }
+#pose-report .unity-foldout__text { white-space: normal; }

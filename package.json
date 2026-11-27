@@ -1,0 +1,15 @@
+{
+  "name": "com.colliderforge",
+  "version": "1.0.0",
+  "displayName": "ColliderForge",
+  "description": "ColliderForge 中文角色碰撞体制作工具。纯工具发行：无测试、示例场景或模型素材。",
+  "unity": "6000.5",
+  "dependencies": {
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.ui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0"
+  }
+}

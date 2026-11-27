@@ -1,0 +1,42 @@
+ColliderForge 1.0.0 中文纯工具包
+
+安装
+适用版本：Unity 6000.5.2f1（Unity 6.5）。
+推荐：Window > Package Management > Package Manager，点击 +，选择 Install package from tarball（或 Add package from tarball），选中随附 .tgz 文件。
+也可解压 ZIP，将 com.colliderforge 整个文件夹放入目标工程 Packages 目录；或选择从磁盘安装该目录内的 package.json。
+两种方式选一种。不要放进 Assets：内置资源使用 Packages/com.colliderforge 路径。
+依赖由 Unity Package Manager 解析：Physics、Animation、IMGUI、UI、UIElements、JSON Serialization 内置模块。依赖未缓存时需要联网。
+不需要测试框架。KCC 仅为移动胶囊用途的可选外部依赖，本包不含第三方 KCC。
+
+包含与排除
+包含 Editor 制作工具、Runtime 输出组件、中文界面、选择预览着色器、默认人形规则模板、逻辑物理预设及说明。
+不含 Tests、验收和性能测试脚本、示例生成脚本、Samples、示例发行包、工程场景、Prefab、角色模型、网格、纹理、材质、动画素材、测试报告、Library 或 ProjectSettings。
+HumanoidDefault.asset 是规则配置，不含角色网格、动画或材质。
+
+开始使用
+1. 打开自己的已保存场景，或进入需要编辑的预制体模式。
+2. Tools > ColliderForge 打开工具；在“开始制作”选择角色根节点，新建或加载工作集。
+3. “模板生成”可使用内置人形模板；其他骨架可展开通用骨架设置。生成后检查映射和覆盖，按模型细调。
+4. “网格与选区”登记来源和身体区域；“形状编辑”调整尺寸、拟合和镜像；“动画检查”验证多个姿态。
+5. “写入与保存”先预览计划并解决冲突，再应用输出，最后保存工作集与目标。保存不会自动应用草稿。
+6. 多角色操作使用“批量处理”；共用物理层和碰撞矩阵使用“项目物理”。高级设置默认折叠。
+
+物理设置
+RoR2 逻辑预设位于 Editor/Presets/RoR2PhysicsPreset.json。
+加载预设仅修改工具逻辑映射；预览并确认后才修改 Unity Layer 和碰撞矩阵。取消不修改实际物理层。
+身体与受击层、布娃娃层的碰撞保护仍生效；工具不会自动给角色根和投射物设置层。
+
+五种输出
+通用碰撞：原生 Collider。
+受击区域：Collider、运动学 Rigidbody、HurtRegion / HurtRegionGroup 元数据。
+布娃娃：刚体、关节及碰撞体图。
+移动胶囊：适配已有兼容 KinematicCharacterController，仅更新约定的三个胶囊尺寸参数。
+攻击形状：手摆形状数据；运行时查询由调用方实现。
+缺少 KCC 时，其余用途仍可使用。本包不含示例角色、控制器或演示游戏。
+
+保存与安全边界
+选区变化不会自动覆盖手调，须显式重新拟合。负/零缩放、斜切、失效绑定和不安全外改会阻止写入。
+保存会保存工作集及当前目标文件中的修改；放弃恢复工具草稿检查点，不隐式丢弃场景中的其他修改。
+工具内导航提供保存/放弃/取消；Unity 原生外部导航无法由公开事件取消，工具保留草稿并提示恢复。
+默认保存后的批量撤销/重做支持同编辑器会话与 Domain Reload，不承诺重启编辑器后保留原生撤销栈。
+场景工作集不会自动接管独立预制体，须建立明确的写入目标和归属。
